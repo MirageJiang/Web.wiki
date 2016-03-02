@@ -1,6 +1,6 @@
-******Development Environment ******
+**Development Environment**
 
-* * * PHP 5.6
-* * * MySQL
-* * * Apache
-* * * Laravel 5.1
+* PHP 5.6
+* MySQL
+* Apache
+* Laravel 5.1
