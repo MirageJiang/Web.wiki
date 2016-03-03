@@ -30,5 +30,6 @@
  10. If and only if 9 does not work, in `public/.htaccess` file, add `RewriteBase /socialmenta/public/` after `RewriteEngine On`
 
 * IDE
- * Author uses Eclipse, it is up to you to choose your preferred IDE
- * PHPStorm 10.0 recommended, click [here](https://www.jetbrains.com/phpstorm/) to download
+ 1. Author uses Eclipse, it is up to you to choose your preferred IDE
+ 2. PHPStorm 10.0 recommended, click [here](https://www.jetbrains.com/phpstorm/) to download
+ 3. `File | Settings | Build, Execution, Deployment, Debugger`, change port to 8081 
