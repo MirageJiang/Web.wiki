@@ -31,4 +31,4 @@
 
 * IDE
  * Author uses Eclipse, it is up to you to choose your preferred IDE
- * to be continued...
+ * PHPStorm 10.0 recommended, click [here](https://www.jetbrains.com/phpstorm/) to download
