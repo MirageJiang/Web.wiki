@@ -33,3 +33,4 @@
  1. Author uses Eclipse, it is up to you to choose your preferred IDE
  2. PHPStorm 10.0 recommended, click [here](https://www.jetbrains.com/phpstorm/) to download
  3. `File | Settings | Build, Execution, Deployment, Debugger`, change port to 8081 
+ 4. Set interpreter to your `PHP.exe` path
